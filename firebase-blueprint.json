@@ -1,0 +1,74 @@
+{
+  "entities": {
+    "vacation": {
+      "collectionName": "vacations",
+      "fields": {
+        "id": "string",
+        "employeeId": "string",
+        "employeeName": "string",
+        "cpf": "string",
+        "cnpj": "string",
+        "empresa": "string",
+        "registrationCode": "string",
+        "department": "string",
+        "role": "string",
+        "periodoAquisitivoInicio": "string",
+        "periodoAquisitivoFim": "string",
+        "prazoLimiteConcessao": "string",
+        "periodoGozoInicio": "string",
+        "periodoGozoFim": "string",
+        "diasGozo": "number",
+        "abonoPecuniario": "boolean",
+        "diasAbono": "number",
+        "status": "string",
+        "cltStatus": "string",
+        "daysToDeadline": "number",
+        "observacoes": "string",
+        "sourceFileName": "string",
+        "extractedAt": "string",
+        "googleDriveLink": "string"
+      }
+    },
+    "employee": {
+      "collectionName": "employees",
+      "fields": {
+        "id": "string",
+        "name": "string",
+        "cnpj": "string",
+        "empresa": "string",
+        "registrationCode": "string",
+        "department": "string",
+        "role": "string",
+        "admissionDate": "string",
+        "email": "string"
+      }
+    },
+    "alert": {
+      "collectionName": "alerts",
+      "fields": {
+        "id": "string",
+        "vacationId": "string",
+        "employeeName": "string",
+        "department": "string",
+        "prazoLimite": "string",
+        "severity": "string",
+        "level": "string",
+        "message": "string",
+        "read": "boolean",
+        "createdAt": "string"
+      }
+    },
+    "setting": {
+      "collectionName": "settings",
+      "fields": {
+        "id": "string",
+        "googleDriveLink": "string",
+        "autoSyncDrive": "boolean",
+        "alertThresholdCriticoDays": "number",
+        "alertThresholdAtencaoDays": "number",
+        "notifyEmailManagers": "boolean",
+        "brandSettings": "map"
+      }
+    }
+  }
+}

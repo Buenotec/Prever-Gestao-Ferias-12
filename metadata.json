@@ -1,0 +1,8 @@
+{
+  "name": "Prever - Gestão e Extração de Férias_1.2",
+  "description": "Sistema de gestão e controle de férias com extração automática de dados de arquivos PDF por IA, dashboard administrativo completo, alertas de prazos CLT e exportação de relatórios em PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
